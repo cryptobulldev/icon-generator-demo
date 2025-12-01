@@ -423,5 +423,3 @@ Health check endpoint.
 ## 📚 Documentation
 
 - **[Design_Decisions.md](./Design_Decisions.md)**: Complete architecture documentation, design decisions, and system structure
-- **[Design_Decisions.md](./Design_Decisions.md)**: Detailed explanations of architectural choices, trade-offs, and why this architecture was chosen
-- **[QUICKSTART.md](./QUICKSTART.md)**: Quick setup guide to get started in 5 minutes
